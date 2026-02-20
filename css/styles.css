@@ -1,0 +1,17 @@
+@import url(/css/colores.css);
+
+body,
+html {
+    background-color: var(--background-color);
+    color: var(--text-color);
+    height: 100vh;
+    width: 100%;
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    flex-direction: column;
+    gap: 10px;
+    margin: 0;
+    padding: 0;
+}

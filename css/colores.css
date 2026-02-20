@@ -1,0 +1,16 @@
+:root {
+    --background-color: #020617;
+    --background-color-2: #0c1327;
+    --background-color-3: #0f172a;
+    --text-color: #475569;
+    --text-color-2: #8d95a2;
+    --title-color: #ffffff;
+    --border: #1e293b;
+    --border-2: rgb(83, 84, 83);
+    --button-color: #dddbfa;
+    --button-background: #4f46e5;
+    --button-border: #4f46e5;
+    --button-2-color: white;
+    --button-2-background: salmon;
+    --button-2-border: rgb(237, 68, 50);
+}
